@@ -1,0 +1,7 @@
+{
+  "prompt": 256,
+  "output": 64,
+  "concurrency": 1,
+  "requests": 12,
+  "seed": 2027
+}

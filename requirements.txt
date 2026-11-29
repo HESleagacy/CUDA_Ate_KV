@@ -1,0 +1,6 @@
+# CUDA/Linux serving environment only. Analysis and figures use the standard library.
+# Install through the notebook or launcher, which selects the CUDA 13.0 TorchAudio wheel.
+vllm==0.33.0
+torch==2.14.0+cu130
+torchvision==0.29.0+cu130
+torchcodec==0.17.0+cu130

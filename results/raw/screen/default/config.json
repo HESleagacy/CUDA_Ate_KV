@@ -1,0 +1,41 @@
+{
+  "args": [
+    "-m",
+    "vllm.entrypoints.cli.main",
+    "serve",
+    "Qwen/Qwen2.5-1.5B-Instruct",
+    "--revision",
+    "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "--tokenizer-revision",
+    "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "--served-model-name",
+    "benchmark-model",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "8765",
+    "--dtype",
+    "float16",
+    "--attention-backend",
+    "TRITON_ATTN",
+    "--generation-config",
+    "vllm",
+    "--max-model-len",
+    "4096",
+    "--max-num-seqs",
+    "64",
+    "--max-num-batched-tokens",
+    "2048",
+    "--no-enable-prefix-caching",
+    "--gpu-memory-utilization",
+    "0.48",
+    "--seed",
+    "2027"
+  ],
+  "environment": {
+    "VLLM_MEMORY_PROFILER_ESTIMATE_CUDAGRAPHS": "1",
+    "VLLM_USE_V2_MODEL_RUNNER": "0",
+    "VLLM_NO_USAGE_STATS": "1",
+    "HF_HUB_OFFLINE": "1"
+  }
+}

@@ -1,0 +1,4 @@
+[gpu_worker.py:772] Available KV cache memory: 3.33 GiB
+[kv_cache_utils.py:1147] GPU KV cache size: 124,512 tokens, Maximum concurrency for 4,096 tokens per request: 30.40x
+[gpu_model_runner.py:6516] Graph capturing finished in 4 secs, took 0.16 GiB
+[gpu_worker.py:1003] CUDA graph pool memory: 0.16 GiB (actual), 0.19 GiB (estimated), difference: 0.03 GiB (21.0%).

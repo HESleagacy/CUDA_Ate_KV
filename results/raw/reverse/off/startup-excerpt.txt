@@ -1,0 +1,3 @@
+[gpu_worker.py:772] Available KV cache memory: 3.52 GiB
+[kv_cache_utils.py:1147] GPU KV cache size: 131,680 tokens, Maximum concurrency for 4,096 tokens per request: 32.15x
+[gpu_model_runner.py:6419] Skipping CUDA graph capture. To turn on CUDA graph capture, ensure `cudagraph_mode` was not manually set to `NONE`

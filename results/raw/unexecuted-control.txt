@@ -1,0 +1,6 @@
+55% memory control (confirmation archive)
+Intended workload: c32, 3,968 input / 128 output tokens, 96 measured requests per mode.
+Observed launcher error: "loopback port 8765 is unavailable".
+Benchmark process returned exit status 2 before either server started.
+No request or GPU memory measurements were obtained from this control.
+Full console log remains in the original archive listed in provenance.json.

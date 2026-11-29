@@ -1,0 +1,22 @@
+{
+  "variants": [
+    "off",
+    "default"
+  ],
+  "python": "3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]",
+  "vllm": "0.33.0",
+  "torch": "2.14.0+cu130",
+  "torch_cuda": "13.0",
+  "compute_capability": [
+    7,
+    5
+  ],
+  "gpu_total_mib": 14912,
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "gpu_budget": 0.48,
+  "slo_ms": {
+    "ttft_ms": 2000,
+    "tpot_ms": 100
+  }
+}

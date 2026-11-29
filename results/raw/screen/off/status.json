@@ -1,0 +1,10 @@
+{
+  "variant": "off",
+  "state": "complete",
+  "startup_s": 144.0484683310001,
+  "kv_tokens": 131680,
+  "kv_budget_gib": 3.52,
+  "graph_capture_gib": null,
+  "graph_capture_s": null,
+  "idle_gpu_sample": "69, 585, 7115"
+}

@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "If you use this artifact, cite this repository and the revision you used."
+title: "CUDA Graphs Ate My KV Cache: The Hidden Trade-off Between GPU Acceleration and LLM Serving Capacity"
+type: software
+authors:
+  - family-names: HESleagacy
+    website: "https://github.com/HESleagacy"

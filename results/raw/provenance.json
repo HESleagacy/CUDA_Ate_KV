@@ -1,0 +1,83 @@
+{
+  "pilot": {
+    "source_archive": "cuda-graphs-results-retry-03.zip",
+    "sha256": "543aa271bcdc9aad2bc80a497bea66a5645ea2088b0cf9078a52c1356b15dc41",
+    "source_prefix": "run",
+    "verbatim_files": {
+      "manifest.json": "3ae47b1e7dcc841493ba575b1ff147c63783dd28aa6b45700347967648f17302",
+      "freeze.txt": "12939b7f57cb841d51c6b25c1bb5f7b7a1ce57598ee52b8f96451b55dbf33cdd",
+      "default/status.json": "4ff32c72dffd67e45588d69b4863292d1290fae6b0a3f5b0106b4be5b3b20677",
+      "off/status.json": "1edb959ce3ab86c90469484b561c73b5b0c0f2b3257cef07e2bed02dbf06bce2",
+      "off/warm_long_c48/workload.json": "d6f11958417c012f920946b775ef0c0b9875d40ea76cfb1c08beebd030a3c69a",
+      "off/warm_long_c48/raw.json": "27e3a572cebd885edf074fe5c4d93ba29cb54cc3d16ed5b4a86ca8bee8681ae2",
+      "off/short_c1/workload.json": "bc68518afec7010309ac58853ffe6208f01916ff0e1a49e21751af8dd4ca4f96",
+      "off/short_c1/raw.json": "0c2f73cfdf731e5d3716380177e2c78ab74bbb20e16eea76b4348578af5eb723",
+      "off/long_c48/workload.json": "6a587bee62d5c6c29821764da9a29d64008fb5fb45849a83613000ef8c1cad31",
+      "off/long_c48/raw.json": "c4e6dce5d6752114cee8bb07c90414accf4f5666d617010d49235c3372751147",
+      "default/warm_long_c48/workload.json": "d6f11958417c012f920946b775ef0c0b9875d40ea76cfb1c08beebd030a3c69a",
+      "default/warm_long_c48/raw.json": "baa786992609f37a3e3bdb1b4153a38fca95d61828eb5cf1a035e8f62dda3530",
+      "default/short_c1/workload.json": "bc68518afec7010309ac58853ffe6208f01916ff0e1a49e21751af8dd4ca4f96",
+      "default/short_c1/raw.json": "e71d5ee341a9d43a9463e96308bb06f2b98975f0d02c395e6cad83defd951eea",
+      "default/long_c48/workload.json": "6a587bee62d5c6c29821764da9a29d64008fb5fb45849a83613000ef8c1cad31",
+      "default/long_c48/raw.json": "8f0f895bcd81fb9671b24c12ae1c365feb2257683b40761728a4cf11a3d001d5"
+    }
+  },
+  "screen": {
+    "source_archive": "milestone-02-4croanw6-results.zip",
+    "sha256": "b4798327fc096bf0427da4b7f80d059d60870ba86982d273034db22cff785c70",
+    "source_prefix": "run",
+    "verbatim_files": {
+      "manifest.json": "3ae47b1e7dcc841493ba575b1ff147c63783dd28aa6b45700347967648f17302",
+      "freeze.txt": "a6014b6b0beb96800abb843acebfacc3ae5ad1f1200e758888faf5cc0e9d8c84",
+      "default/status.json": "9ecd44395902ff477755928d28cb400343a9419ebc75298ca2ac4089fe906d1e",
+      "off/status.json": "7af513c09d27226b2060433a4e26d6623241f9a96c0fbbb9581081e64bdbd31e",
+      "off/long_c32/workload.json": "22f6d104b966f7ea6bc7714e526204b4415944bf3d097ce2af9314ec5e7e831a",
+      "off/long_c32/raw.json": "ccbb49e94f516b1e65e70d9752366555b64707d3a4989e35033cccf4c4ac4193",
+      "off/warm_long_c32/workload.json": "c8a04093d72ddf3d6d7b098537e6089511702b0a17637afa32f1e923c56842b7",
+      "off/warm_long_c32/raw.json": "75c743beda920d44cef3ce57186333fb267325cc5abeb317307405f35ab741fc",
+      "off/long_c24/workload.json": "3ef3208ad4031133c712190056f79ed641e47ca1cc06037c7d2c38cc928f7deb",
+      "off/long_c24/raw.json": "a77de58674ca5f250d398cd20eedb6a52bae704a8d8b59e85a61717c979e5bd0",
+      "off/warm_long_c24/workload.json": "00f1fa2ff1ae93e5e9b169ae0f408456393b54b04c55dde5329bf7fd87b0695d",
+      "off/warm_long_c24/raw.json": "2b00fe74961de7894bcfcd67d7207d3d91522004112eaf8f43114df14b4a6368",
+      "default/long_c32/workload.json": "22f6d104b966f7ea6bc7714e526204b4415944bf3d097ce2af9314ec5e7e831a",
+      "default/long_c32/raw.json": "f478dcbbffbac85679bd9425d2ef33ddcb47843a3639508f6157f57a0f265c43",
+      "default/warm_long_c32/workload.json": "c8a04093d72ddf3d6d7b098537e6089511702b0a17637afa32f1e923c56842b7",
+      "default/warm_long_c32/raw.json": "0196dfaf5aeaf9acee49388d30db75fb738a0860d9dd57f79edfb36ce129ad2a",
+      "default/long_c24/workload.json": "3ef3208ad4031133c712190056f79ed641e47ca1cc06037c7d2c38cc928f7deb",
+      "default/long_c24/raw.json": "1e5f308c0b8af06ab1bd2405f3f0bfcb5d72d5ea8e75d555bc075e2a1f9a1d4e",
+      "default/warm_long_c24/workload.json": "00f1fa2ff1ae93e5e9b169ae0f408456393b54b04c55dde5329bf7fd87b0695d",
+      "default/warm_long_c24/raw.json": "6556e06a69d54838b554dc5567ba04b279184bd85d4b76e671fa66e7d7974e2d"
+    }
+  },
+  "reverse": {
+    "source_archive": "cuda-confirm-95hxiiuu-results.zip",
+    "sha256": "994020ecd9fe162edc4277bb26c86640d5d9f779d749c67c4ad0bdf75b694e4d",
+    "source_prefix": "repeat-48",
+    "verbatim_files": {
+      "manifest.json": "4b61b198da4f777e641118e73cd77cd4bb4f586a0ed2f6a716d553ed88f94dda",
+      "freeze.txt": "a6014b6b0beb96800abb843acebfacc3ae5ad1f1200e758888faf5cc0e9d8c84",
+      "off/status.json": "768ee539960128ea7508eed7cc5229608d400faa89b7e97b4a8b0b3b185118d1",
+      "default/status.json": "059a1c15935615523b58f1b6bdc17c750f0ae2b8788cf4aeb21cfb76654fd1e2",
+      "default/short_c1/raw.json": "ac4d5f5c213f7b10e3bdf68ee0fc69d002003bc299829c248291b269b7b9a1c4",
+      "default/short_c1/workload.json": "bc68518afec7010309ac58853ffe6208f01916ff0e1a49e21751af8dd4ca4f96",
+      "default/long_c32/raw.json": "8911a253d936f97473b103d1c3665de8829579b8f6231559fd43a3f0c1be6c32",
+      "default/long_c32/workload.json": "22f6d104b966f7ea6bc7714e526204b4415944bf3d097ce2af9314ec5e7e831a",
+      "default/warm_long_c24/raw.json": "c1e47465f2cbbbb4a8d831dc49fd40a26c199cb98ecc76ff394f3de096cd6279",
+      "default/warm_long_c24/workload.json": "00f1fa2ff1ae93e5e9b169ae0f408456393b54b04c55dde5329bf7fd87b0695d",
+      "default/long_c24/raw.json": "e6b7f7d52d39f86c22ec47a8e014972097361da07162be19e41b67e88289e4e3",
+      "default/long_c24/workload.json": "3ef3208ad4031133c712190056f79ed641e47ca1cc06037c7d2c38cc928f7deb",
+      "default/warm_long_c32/raw.json": "6e2dcd5a14e0a3829618ca2a4e4d8fedde581c1f4caca069dac98121f127351f",
+      "default/warm_long_c32/workload.json": "c8a04093d72ddf3d6d7b098537e6089511702b0a17637afa32f1e923c56842b7",
+      "off/short_c1/raw.json": "4b29c7b33fcb63375f80c2178be76aec47d12b2c2aeac44b9a9130732a12eb5b",
+      "off/short_c1/workload.json": "bc68518afec7010309ac58853ffe6208f01916ff0e1a49e21751af8dd4ca4f96",
+      "off/long_c32/raw.json": "b747302a5fbf3d3b1ee7f6c9a671362b5cef4ecd472b50882a3ed24fdce78e8a",
+      "off/long_c32/workload.json": "22f6d104b966f7ea6bc7714e526204b4415944bf3d097ce2af9314ec5e7e831a",
+      "off/warm_long_c24/raw.json": "d5df77ea9f8bc3d729f53f08facd14d84c1d708f1d9b3184ee77fc4ce8081e4e",
+      "off/warm_long_c24/workload.json": "00f1fa2ff1ae93e5e9b169ae0f408456393b54b04c55dde5329bf7fd87b0695d",
+      "off/long_c24/raw.json": "e952c35bcd7418ce86a6d9223c926fe841a98eed33946c70736e38fc5c7f9258",
+      "off/long_c24/workload.json": "3ef3208ad4031133c712190056f79ed641e47ca1cc06037c7d2c38cc928f7deb",
+      "off/warm_long_c32/raw.json": "2835b6c265f7960f49f606466271ee9131f4e09e8800b68edf0a9989d4dd14e2",
+      "off/warm_long_c32/workload.json": "c8a04093d72ddf3d6d7b098537e6089511702b0a17637afa32f1e923c56842b7"
+    }
+  }
+}

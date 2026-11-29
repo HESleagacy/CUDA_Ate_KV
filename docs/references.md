@@ -1,0 +1,7 @@
+# Technical references
+
+- [PyTorch CUDA semantics: CUDA Graphs](https://docs.pytorch.org/docs/stable/notes/cuda.html#cuda-graphs) — replay and private memory pools. Replay reduces CPU launch overhead; it does not make every GPU kernel faster.
+- [vLLM v0.33.0 worker](https://github.com/vllm-project/vllm/blob/v0.33.0/vllm/v1/worker/gpu_worker.py#L700-L775) — profiling estimates graph memory and subtracts the applied estimate from the available KV budget. [KV sizing](https://github.com/vllm-project/vllm/blob/v0.33.0/vllm/v1/core/kv_cache_utils.py#L1122-L1153) converts the budget into a group-aware token capacity; its concurrency log is not a load-test result.
+- [vLLM v0.33.0 scheduler](https://github.com/vllm-project/vllm/blob/v0.33.0/vllm/v1/core/sched/scheduler.py#L1799-L1844) — preemption frees blocks, resets computed-token bookkeeping, and requeues the request.
+- [vLLM PR #30515](https://github.com/vllm-project/vllm/pull/30515) — initial graph-memory estimate for startup budgeting. [Issue #65973](https://github.com/vllm-project/vllm/issues/65973) reports a prefill speedup and KV capacity cost on a different model and GPU. [Issue #62556](https://github.com/vllm-project/vllm/issues/62556) reports a workload-dependent reversal when expanding graph capture; it does not isolate the cache effect.
+- [PagedAttention](https://arxiv.org/abs/2309.06180) and [DistServe](https://arxiv.org/abs/2401.09670) provide background on KV capacity and latency-constrained goodput. Neither is evidence for this T4 result.

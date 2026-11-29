@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1260" height="660" viewBox="0 0 1260 660" role="img" aria-labelledby="title desc">
+<title id="title">Less KV cache and more preemptions, without a demonstrated serving penalty</title>
+<desc id="desc">Five zero-based panels compare graphs disabled and default capture. Default improves light-load decode time and reduces capacity. At c32 and c48 it records 3.125 preemptions per 100 completions; neither throughput nor tail latency shows a material penalty.</desc>
+<rect width="1260" height="660" fill="#f8fafc"/>
+<g font-family="system-ui,sans-serif" fill="#172235">
+<text x="28" y="42" font-size="27" font-weight="700">Less KV cache, faster decode — no demonstrated serving penalty</text>
+<text x="28" y="71" font-size="16">Tesla T4  ·  vLLM 0.33.0  ·  Qwen2.5-1.5B-Instruct FP16  ·  48% configured GPU memory budget</text>
+<rect x="28" y="100" width="390" height="240" rx="10" fill="white" stroke="#d9e2ed"/>
+<text x="44" y="128" font-size="18" font-weight="700">KV capacity</text>
+<text x="44" y="149" font-size="13">thousand tokens</text>
+<path d="M81 304.00H393" stroke="#e0e7ef"/>
+<text x="74" y="308.00" text-anchor="end" font-size="11">0</text>
+<path d="M81 260.67H393" stroke="#e0e7ef"/>
+<text x="74" y="264.67" text-anchor="end" font-size="11">50</text>
+<path d="M81 217.33H393" stroke="#e0e7ef"/>
+<text x="74" y="221.33" text-anchor="end" font-size="11">100</text>
+<path d="M81 174.00H393" stroke="#e0e7ef"/>
+<text x="74" y="178.00" text-anchor="end" font-size="11">150</text>
+<text x="238" y="325" text-anchor="middle" font-size="13">c1</text>
+<circle cx="212.00" cy="189.88" r="3.6" fill="#355c88"><title>131.680</title></circle>
+<circle cx="220.00" cy="189.88" r="3.6" fill="#355c88"><title>131.680</title></circle>
+<circle cx="228.00" cy="189.88" r="3.6" fill="#355c88"><title>131.680</title></circle>
+<circle cx="248.00" cy="196.09" r="3.6" fill="#a33d24"><title>124.512</title></circle>
+<circle cx="256.00" cy="196.09" r="3.6" fill="#a33d24"><title>124.512</title></circle>
+<circle cx="264.00" cy="196.09" r="3.6" fill="#a33d24"><title>124.512</title></circle>
+<rect x="433" y="100" width="390" height="240" rx="10" fill="white" stroke="#d9e2ed"/>
+<text x="449" y="128" font-size="18" font-weight="700">Light-load decode</text>
+<text x="449" y="149" font-size="13">median TPOT (ms)</text>
+<path d="M486 304.00H798" stroke="#e0e7ef"/>
+<text x="479" y="308.00" text-anchor="end" font-size="11">0</text>
+<path d="M486 260.67H798" stroke="#e0e7ef"/>
+<text x="479" y="264.67" text-anchor="end" font-size="11">10</text>
+<path d="M486 217.33H798" stroke="#e0e7ef"/>
+<text x="479" y="221.33" text-anchor="end" font-size="11">20</text>
+<path d="M486 174.00H798" stroke="#e0e7ef"/>
+<text x="479" y="178.00" text-anchor="end" font-size="11">30</text>
+<text x="643" y="325" text-anchor="middle" font-size="13">c1</text>
+<circle cx="621.00" cy="189.34" r="3.6" fill="#355c88"><title>26.460</title></circle>
+<circle cx="629.00" cy="190.79" r="3.6" fill="#355c88"><title>26.125</title></circle>
+<circle cx="657.00" cy="239.29" r="3.6" fill="#a33d24"><title>14.933</title></circle>
+<circle cx="665.00" cy="233.92" r="3.6" fill="#a33d24"><title>16.173</title></circle>
+<rect x="838" y="100" width="390" height="240" rx="10" fill="white" stroke="#d9e2ed"/>
+<text x="854" y="128" font-size="18" font-weight="700">Throughput</text>
+<text x="854" y="149" font-size="13">output tokens/s</text>
+<path d="M891 304.00H1203" stroke="#e0e7ef"/>
+<text x="884" y="308.00" text-anchor="end" font-size="11">0</text>
+<path d="M891 271.50H1203" stroke="#e0e7ef"/>
+<text x="884" y="275.50" text-anchor="end" font-size="11">10</text>
+<path d="M891 239.00H1203" stroke="#e0e7ef"/>
+<text x="884" y="243.00" text-anchor="end" font-size="11">20</text>
+<path d="M891 206.50H1203" stroke="#e0e7ef"/>
+<text x="884" y="210.50" text-anchor="end" font-size="11">30</text>
+<path d="M891 174.00H1203" stroke="#e0e7ef"/>
+<text x="884" y="178.00" text-anchor="end" font-size="11">40</text>
+<text x="944.667" y="325" text-anchor="middle" font-size="13">c24</text>
+<circle cx="922.67" cy="184.77" r="3.6" fill="#355c88"><title>36.687</title></circle>
+<circle cx="930.67" cy="185.65" r="3.6" fill="#355c88"><title>36.415</title></circle>
+<circle cx="958.67" cy="184.54" r="3.6" fill="#a33d24"><title>36.756</title></circle>
+<circle cx="966.67" cy="185.94" r="3.6" fill="#a33d24"><title>36.327</title></circle>
+<text x="1048" y="325" text-anchor="middle" font-size="13">c32</text>
+<circle cx="1026.00" cy="184.36" r="3.6" fill="#355c88"><title>36.813</title></circle>
+<circle cx="1034.00" cy="184.95" r="3.6" fill="#355c88"><title>36.631</title></circle>
+<circle cx="1062.00" cy="186.61" r="3.6" fill="#a33d24"><title>36.120</title></circle>
+<circle cx="1070.00" cy="188.24" r="3.6" fill="#a33d24"><title>35.619</title></circle>
+<text x="1151.33" y="325" text-anchor="middle" font-size="13">c48</text>
+<circle cx="1133.33" cy="182.47" r="3.6" fill="#355c88"><title>37.393</title></circle>
+<circle cx="1169.33" cy="185.93" r="3.6" fill="#a33d24"><title>36.329</title></circle>
+<rect x="28" y="356" width="390" height="240" rx="10" fill="white" stroke="#d9e2ed"/>
+<text x="44" y="384" font-size="18" font-weight="700">Scheduler preemptions</text>
+<text x="44" y="405" font-size="13">events per 100 completions</text>
+<path d="M81 560.00H393" stroke="#e0e7ef"/>
+<text x="74" y="564.00" text-anchor="end" font-size="11">0</text>
+<path d="M81 527.50H393" stroke="#e0e7ef"/>
+<text x="74" y="531.50" text-anchor="end" font-size="11">1</text>
+<path d="M81 495.00H393" stroke="#e0e7ef"/>
+<text x="74" y="499.00" text-anchor="end" font-size="11">2</text>
+<path d="M81 462.50H393" stroke="#e0e7ef"/>
+<text x="74" y="466.50" text-anchor="end" font-size="11">3</text>
+<path d="M81 430.00H393" stroke="#e0e7ef"/>
+<text x="74" y="434.00" text-anchor="end" font-size="11">4</text>
+<text x="134.667" y="581" text-anchor="middle" font-size="13">c24</text>
+<circle cx="112.67" cy="560.00" r="3.6" fill="#355c88"><title>0.000</title></circle>
+<circle cx="120.67" cy="560.00" r="3.6" fill="#355c88"><title>0.000</title></circle>
+<circle cx="148.67" cy="560.00" r="3.6" fill="#a33d24"><title>0.000</title></circle>
+<circle cx="156.67" cy="560.00" r="3.6" fill="#a33d24"><title>0.000</title></circle>
+<text x="238" y="581" text-anchor="middle" font-size="13">c32</text>
+<circle cx="216.00" cy="560.00" r="3.6" fill="#355c88"><title>0.000</title></circle>
+<circle cx="224.00" cy="560.00" r="3.6" fill="#355c88"><title>0.000</title></circle>
+<circle cx="252.00" cy="458.44" r="3.6" fill="#a33d24"><title>3.125</title></circle>
+<circle cx="260.00" cy="458.44" r="3.6" fill="#a33d24"><title>3.125</title></circle>
+<text x="341.333" y="581" text-anchor="middle" font-size="13">c48</text>
+<circle cx="323.33" cy="560.00" r="3.6" fill="#355c88"><title>0.000</title></circle>
+<circle cx="359.33" cy="458.44" r="3.6" fill="#a33d24"><title>3.125</title></circle>
+<rect x="433" y="356" width="390" height="240" rx="10" fill="white" stroke="#d9e2ed"/>
+<text x="449" y="384" font-size="18" font-weight="700">Tail latency</text>
+<text x="449" y="405" font-size="13">p95 end-to-end (s)</text>
+<path d="M486 560.00H798" stroke="#e0e7ef"/>
+<text x="479" y="564.00" text-anchor="end" font-size="11">0</text>
+<path d="M486 531.11H798" stroke="#e0e7ef"/>
+<text x="479" y="535.11" text-anchor="end" font-size="11">60</text>
+<path d="M486 502.22H798" stroke="#e0e7ef"/>
+<text x="479" y="506.22" text-anchor="end" font-size="11">120</text>
+<path d="M486 473.33H798" stroke="#e0e7ef"/>
+<text x="479" y="477.33" text-anchor="end" font-size="11">180</text>
+<path d="M486 444.44H798" stroke="#e0e7ef"/>
+<text x="479" y="448.44" text-anchor="end" font-size="11">240</text>
+<text x="539.667" y="581" text-anchor="middle" font-size="13">c24</text>
+<circle cx="517.67" cy="494.25" r="3.6" fill="#355c88"><title>136.550</title></circle>
+<circle cx="525.67" cy="493.94" r="3.6" fill="#355c88"><title>137.199</title></circle>
+<circle cx="553.67" cy="494.43" r="3.6" fill="#a33d24"><title>136.191</title></circle>
+<circle cx="561.67" cy="493.60" r="3.6" fill="#a33d24"><title>137.911</title></circle>
+<text x="643" y="581" text-anchor="middle" font-size="13">c32</text>
+<circle cx="621.00" cy="468.69" r="3.6" fill="#355c88"><title>189.636</title></circle>
+<circle cx="629.00" cy="468.30" r="3.6" fill="#355c88"><title>190.455</title></circle>
+<circle cx="657.00" cy="470.68" r="3.6" fill="#a33d24"><title>185.504</title></circle>
+<circle cx="665.00" cy="469.37" r="3.6" fill="#a33d24"><title>188.230</title></circle>
+<text x="746.333" y="581" text-anchor="middle" font-size="13">c48</text>
+<circle cx="728.33" cy="440.87" r="3.6" fill="#355c88"><title>247.431</title></circle>
+<circle cx="764.33" cy="441.26" r="3.6" fill="#a33d24"><title>246.613</title></circle>
+<circle cx="865" cy="399" r="5" fill="#355c88"/><text x="879" y="404" font-size="15">Graphs off, compilation retained</text>
+<circle cx="865" cy="428" r="5" fill="#a33d24"/><text x="879" y="433" font-size="15">Default capture</text>
+<text x="860" y="469" font-size="14">Each dot is one measured run or startup.</text>
+<text x="860" y="491" font-size="14">Horizontal offsets separate repeated dots.</text>
+<text x="860" y="521" font-size="14">c = client concurrency cap, not GPU residency.</text>
+<text x="28" y="632" font-size="14">c1: 256 input / 64 output, 12 requests per arm. c24–48: 3,968 input / 128 output, 96 per arm. Points are not interpolated.</text>
+</g></svg>
